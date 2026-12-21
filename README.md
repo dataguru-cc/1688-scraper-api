@@ -275,7 +275,7 @@ Search 1688.com wholesale offers by keyword and get products with wholesale pric
 
 | Parameter | Type | Required | Description |
 | --- | --- | --- | --- |
-| `limit` | integer | no | Maximum number of search results to return. Default: `20`. |
+| `limit` | integer | no | Number of search results to return (1-100). One search page holds about 20; larger limits read the following pages. Default: `20`. |
 | `location` | string | no | Two-letter country code for proxy routing (default CN). |
 | `page` | integer | no | Page number for pagination. Default: `1`. |
 | `query` | string | yes | Search keywords, e.g. "手机壳" or "t shirt" |
