@@ -2,14 +2,14 @@
 
 Scrape 1688 with a JSON API. This repo has working Python examples for DataGuru's 1688 scraper APIs: 1688 Product Details and 1688 Product Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0022 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## 1688 APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
 | [1688 Product Details](#1688-product-details) | Get maximum detailed wholesale product data from a 1688.com offer URL including tiered wholesale price ladders, MOQ, full specifications, SKU variation matrix, supplier profile, and high-res media gallery. | $0.0022 | [https://dataguru.cc/apis/1688-product-details/](https://dataguru.cc/apis/1688-product-details/) |
-| [1688 Product Search](#1688-product-search) | Search 1688.com wholesale offers by keyword and get products with wholesale prices, MOQ, transaction volumes, repeat purchase rates, seller locations, and trust badges. | $0.0012 | [https://dataguru.cc/apis/1688-product-search/](https://dataguru.cc/apis/1688-product-search/) |
+| [1688 Product Search](#1688-product-search) | Search 1688.com wholesale offers by keyword and get products with wholesale prices, MOQ, transaction volumes, repeat purchase rates, seller locations, and trust badges. | $0.008 | [https://dataguru.cc/apis/1688-product-search/](https://dataguru.cc/apis/1688-product-search/) |
 
 ## Quick start
 
@@ -268,7 +268,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search 1688.com wholesale offers by keyword and get products with wholesale prices, MOQ, transaction volumes, repeat purchase rates, seller locations, and trust badges.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/1688/products/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.008 per request ($8.00 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/1688-product-search/
 - Documentation: https://dataguru.cc/documentation/1688-product-search/

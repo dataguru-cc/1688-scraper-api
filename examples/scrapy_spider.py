@@ -2,7 +2,7 @@
 
 Runs DataGuru's 1688 APIs and prints the JSON they return:
   - 1688 Product Details: $0.0022 per successful request ($2.20 per 1,000)
-  - 1688 Product Search: $0.0012 per successful request ($1.20 per 1,000)
+  - 1688 Product Search: $0.008 per request ($8.00 per 1,000)
 
 Setup:
     pip install -r requirements.txt
