@@ -1,8 +1,8 @@
 """1688 scraper API: DataGuru Python SDK example.
 
 Runs DataGuru's 1688 APIs and prints the JSON they return:
-  - 1688 Product Details: $0.0022 per successful request ($2.20 per 1,000)
-  - 1688 Product Search: $0.008 per request ($8.00 per 1,000)
+  - 1688 Product Details: $0.0025 per successful request ($2.50 per 1,000)
+  - 1688 Product Search: $0.0027 per request ($2.70 per 1,000)
 
 Setup:
     pip install -r requirements.txt
@@ -27,7 +27,7 @@ def ali1688_product_details(dg):
 
 
 def ali1688_product_search(dg):
-    """1688 Product Search: Search 1688.com wholesale offers by keyword and get products with wholesale prices, MOQ, transaction volumes, repeat purchase rates, seller locations, and trust badges."""
+    """1688 Product Search: Search 1688.com wholesale offers by keyword and get products with wholesale prices, transaction volumes, repeat purchase rates, seller locations, and trust badges."""
     return dg.call(
         "1688-product-search",
         query="手机壳",
