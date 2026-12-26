@@ -77,8 +77,8 @@ Values are type placeholders from the API's published schema, not real data.
     "name": "手机保护套"
   },
   "pricing": {
-    "display_price": "5.8",
-    "min_price": 5.8,
+    "display_price": "5.20-5.80",
+    "min_price": 5.2,
     "max_price": 5.8,
     "currency": "CNY",
     "unit": "件",
@@ -86,6 +86,14 @@ Values are type placeholders from the API's published schema, not real data.
       {
         "begin_amount": 1,
         "price": 5.8
+      },
+      {
+        "begin_amount": 100,
+        "price": 5.5
+      },
+      {
+        "begin_amount": 1000,
+        "price": 5.2
       }
     ]
   },
@@ -190,7 +198,7 @@ Values are type placeholders from the API's published schema, not real data.
       "sku_id": "6300020934297",
       "spec_id": "ae809412564513e3afc39f3a7dbe30e6",
       "name": "奶酪白 棕浪几何+檀棕圆支架 > 18pro",
-      "price": 1.0,
+      "price": 5.8,
       "stock": 3995,
       "sale_count": 0
     },
@@ -198,7 +206,7 @@ Values are type placeholders from the API's published schema, not real data.
       "sku_id": "6079856422142",
       "spec_id": "5620929f2ef96602ed6942ff8b91adcb",
       "name": "烟灰蓝 奶白签黑点+酸奶油圆支架 > 15promax",
-      "price": 1.0,
+      "price": 5.8,
       "stock": 3971,
       "sale_count": 0
     },
@@ -206,7 +214,7 @@ Values are type placeholders from the API's published schema, not real data.
       "sku_id": "6079856422177",
       "spec_id": "54177fb0f188628e93bc843bf5b4426e",
       "name": "奶油黄 棕黑小点+烘咖圆支架 > 11",
-      "price": 1.0,
+      "price": 5.8,
       "stock": 3983,
       "sale_count": 0
     }
