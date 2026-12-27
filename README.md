@@ -45,7 +45,7 @@ Get maximum detailed wholesale product data from a 1688.com offer URL including 
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/1688/products/details`
 - Price: $0.0007 per successful request ($0.70 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/1688-product-details/
 - Documentation: https://dataguru.cc/documentation/1688-product-details/
 
@@ -277,7 +277,7 @@ Search 1688.com wholesale offers by keyword and get products with wholesale pric
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/1688/products/search`
 - Price: $0.0007 per request ($0.70 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/1688-product-search/
 - Documentation: https://dataguru.cc/documentation/1688-product-search/
 
