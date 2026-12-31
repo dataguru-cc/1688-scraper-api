@@ -1,8 +1,8 @@
 """1688 scraper API: asyncio + httpx example.
 
 Runs DataGuru's 1688 APIs and prints the JSON they return:
-  - 1688 Product Details: $0.0007 per successful request ($0.70 per 1,000)
-  - 1688 Product Search: $0.0007 per request ($0.70 per 1,000)
+  - 1688 Product Details: $0.0006 per successful request ($0.60 per 1,000)
+  - 1688 Product Search: $0.0006 per request ($0.60 per 1,000)
 
 Setup:
     pip install -r requirements.txt
